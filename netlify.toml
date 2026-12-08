@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/db/*"
+  to = "/.netlify/functions/proxy/:splat"
+  status = 200
