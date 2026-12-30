@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "primary": "https://voice-yok-proxy-production.up.railway.app",
+  "fallbacks": [
+    "https://voiceyokproxy-22tuvse4.back4.app"
+  ]
+}
